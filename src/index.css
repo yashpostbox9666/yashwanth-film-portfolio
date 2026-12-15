@@ -1,0 +1,365 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --sky-top: #4b96cc;
+  --sky-mid: #6cb4e0;
+  --sky-low: #9ed2f2;
+  --lime-hud: #a3ff12;
+  --lime-neon: #b4ff00;
+  --cardboard-cream: #f4ebd2;
+  --crt-beige: #ded6c4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #5ca6d6;
+  background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 45%, var(--sky-low) 100%);
+  color: #0b1324;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', 'Playfair Display', Georgia, serif;
+}
+
+.font-mono-hud {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Frosted liquid-glass pill navbar & switchers */
+.metallic-pill {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(238, 246, 255, 0.44) 55%,
+    rgba(226, 238, 250, 0.56) 100%
+  );
+  backdrop-filter: blur(26px) saturate(1.85);
+  -webkit-backdrop-filter: blur(26px) saturate(1.85);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 20px 44px -14px rgba(15, 23, 42, 0.28),
+    0 1.5px 0 rgba(255, 255, 255, 0.96) inset,
+    0 -1px 0 rgba(148, 163, 184, 0.22) inset;
+}
+
+/* Warm frosted-glass card (preserves editorial cream tone with true translucency) */
+.manila-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 253, 246, 0.74) 0%,
+    rgba(247, 239, 217, 0.52) 100%
+  );
+  backdrop-filter: blur(22px) saturate(1.65);
+  -webkit-backdrop-filter: blur(22px) saturate(1.65);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow:
+    0 20px 42px -14px rgba(15, 23, 42, 0.25),
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 -1px 0 rgba(212, 192, 140, 0.35) inset;
+}
+
+/* Crystal frosted hardware shell for CRT monitor & grid bezels */
+.crt-bezel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(235, 238, 242, 0.44) 55%,
+    rgba(216, 222, 230, 0.52) 100%
+  );
+  backdrop-filter: blur(24px) saturate(1.75);
+  -webkit-backdrop-filter: blur(24px) saturate(1.75);
+  border: 1.5px solid rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 30px 64px -18px rgba(15, 23, 42, 0.36),
+    inset 0 2px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -6px 14px rgba(15, 23, 42, 0.08);
+}
+
+/* Pure frosted glass surface for showcase cards & floating HUD panels */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.68) 0%,
+    rgba(241, 248, 255, 0.42) 100%
+  );
+  backdrop-filter: blur(24px) saturate(1.8);
+  -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 22px 46px -14px rgba(15, 23, 42, 0.24),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.95);
+}
+
+.glass-dark {
+  background: linear-gradient(
+    155deg,
+    rgba(12, 20, 38, 0.82) 0%,
+    rgba(15, 23, 42, 0.68) 100%
+  );
+  backdrop-filter: blur(20px) saturate(1.6);
+  -webkit-backdrop-filter: blur(20px) saturate(1.6);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow:
+    0 20px 44px -12px rgba(5, 8, 17, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.crt-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 1px,
+    rgba(0, 0, 0, 0.24) 2px,
+    rgba(0, 0, 0, 0.24) 3px
+  );
+}
+
+/* Tactile semi-transparent masking tape */
+.masking-tape {
+  background: linear-gradient(135deg, rgba(252, 245, 212, 0.88) 0%, rgba(235, 221, 173, 0.82) 100%);
+  border: 1px solid rgba(180, 160, 110, 0.4);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+}
+
+.halftone-dots {
+  background-image: radial-gradient(rgba(11, 19, 36, 0.16) 1px, transparent 1px);
+  background-size: 13px 13px;
+}
+
+.film-perforations {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.9) 38%, transparent 42%);
+  background-size: 14px 18px;
+}
+
+.lime-marker {
+  background-color: var(--lime-hud);
+  color: #0b1324;
+  padding: 0.04rem 0.44rem;
+  border-radius: 0.28rem;
+  box-shadow: 0 2px 0 rgba(11, 19, 36, 0.18);
+}
+
+/* Spring Entrance Choreography */
+@keyframes fadeUpSpring {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.reveal-up {
+  animation: fadeUpSpring 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal-delay-1 {
+  animation-delay: 80ms;
+}
+
+.reveal-delay-2 {
+  animation-delay: 160ms;
+}
+
+.reveal-delay-3 {
+  animation-delay: 240ms;
+}
+
+/* Cloud Drifting Animation */
+@keyframes cloudDrift {
+  0%, 100% {
+    transform: translateX(-1.5%) translateY(0px);
+  }
+  50% {
+    transform: translateX(1.5%) translateY(-4px);
+  }
+}
+
+.clouds-drift {
+  animation: cloudDrift 16s ease-in-out infinite;
+}
+
+/* Lanyard Pendulum + Pull Physics */
+@keyframes medalSway {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+.lanyard-sway {
+  transform-origin: top center;
+  animation: medalSway 4.2s ease-in-out infinite;
+  transition: transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.lanyard-sway:hover {
+  animation-play-state: paused;
+  transform: translateY(9px) scale(1.08) rotate(-1deg);
+}
+
+.lanyard-sway:active {
+  transform: translateY(15px) scale(1.04);
+}
+
+/* Floating CV Cutouts */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2.4deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1.6deg);
+  }
+}
+
+@keyframes floatSlowAlt {
+  0%, 100% {
+    transform: translateY(0px) rotate(2.6deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(-1.5deg);
+  }
+}
+
+.float-prop {
+  animation: floatSlow 5.4s ease-in-out infinite;
+  transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 260ms ease;
+}
+
+.float-prop:hover {
+  animation-play-state: paused;
+  transform: translateY(-6px) rotate(0deg) scale(1.04);
+}
+
+.float-prop-alt {
+  animation: floatSlowAlt 6.2s ease-in-out infinite;
+  transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 260ms ease;
+}
+
+.float-prop-alt:hover {
+  animation-play-state: paused;
+  transform: translateY(-6px) rotate(0deg) scale(1.04);
+}
+
+/* Laser Sweep Inside CRT Screen */
+@keyframes scanSweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(550%);
+  }
+}
+
+.scan-laser {
+  animation: scanSweep 1.15s linear infinite;
+}
+
+/* Patch Cable Data Pulse */
+@keyframes cableDash {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+
+.cable-flow {
+  stroke-dasharray: 8 8;
+  animation: cableDash 0.8s linear infinite;
+}
+
+/* CRT Modal Power-On Beam */
+@keyframes crtPowerOn {
+  0% {
+    opacity: 0.15;
+    transform: scaleY(0.03) scaleX(0.7);
+    filter: brightness(2.6);
+  }
+  45% {
+    opacity: 0.95;
+    transform: scaleY(1.02) scaleX(1.01);
+    filter: brightness(1.3);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleY(1) scaleX(1);
+    filter: brightness(1);
+  }
+}
+
+.crt-power-on {
+  animation: crtPowerOn 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Clapperboard Snap on Hover */
+@keyframes clapperSnap {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  35% {
+    transform: rotate(-16deg);
+  }
+  65% {
+    transform: rotate(3deg);
+  }
+}
+
+.clapper-group:hover .clapper-arm {
+  animation: clapperSnap 480ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Subtle Letter Jiggle Pop */
+@keyframes letterSpark {
+  0% {
+    transform: scale(0.92) rotate(-4deg);
+  }
+  55% {
+    transform: translateY(-10px) scale(1.08) rotate(3deg);
+  }
+  100% {
+    transform: translateY(-8px) scale(1.02) rotate(2deg);
+  }
+}
+
+.letter-active-pop {
+  animation: letterSpark 360ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Perspective Shelf Books */
+.book-3d {
+  transform-style: preserve-3d;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 380ms ease;
+}
+
+.book-3d:hover {
+  transform: perspective(1100px) rotateY(-6deg) translateY(-12px) scale(1.035);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-prop,
+  .float-prop-alt,
+  .lanyard-sway,
+  .clouds-drift,
+  .reveal-up,
+  .crt-power-on {
+    animation: none !important;
+  }
+}
