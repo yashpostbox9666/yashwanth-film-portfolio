@@ -91,7 +91,7 @@ export function App() {
       {toastMsg && (
         <div
           id="portfolioToast"
-          className="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-full bg-slate-950 text-[#A3FF12] font-mono-hud text-xs font-bold shadow-2xl border border-[#A3FF12]/50"
+          className="fixed bottom-4 sm:bottom-5 inset-x-4 sm:inset-x-auto sm:right-5 z-50 px-4 py-2.5 rounded-full bg-slate-950 text-[#A3FF12] font-mono-hud text-xs font-bold shadow-2xl border border-[#A3FF12]/50 text-center sm:text-left"
         >
           {toastMsg}
         </div>

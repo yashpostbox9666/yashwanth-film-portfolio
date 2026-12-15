@@ -97,11 +97,11 @@ export function MakingOfSection({ onSelectChapter }: MakingOfSectionProps) {
             <span className="font-editorial text-2xl sm:text-3xl italic text-slate-950">The</span>
 
             {/* Multi-Material Interactive Kitbashed Hardware Keys: M A K I N G   O F */}
-            <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2.5">
+            <div className="grid grid-cols-4 sm:flex sm:flex-wrap items-center justify-items-center justify-center gap-2 sm:gap-2.5">
               {KITBASH_LETTERS.map((item, idx) => {
                 const isActive =
                   activeLetter?.letter === item.letter && idx === KITBASH_LETTERS.indexOf(item);
-                const spacer = idx === 6 ? 'ml-3 sm:ml-5' : '';
+                const spacer = idx === 6 ? 'sm:ml-5' : '';
                 const slightTilt = idx % 2 === 0 ? '-rotate-1' : 'rotate-1';
                 return (
                   <button
@@ -109,7 +109,7 @@ export function MakingOfSection({ onSelectChapter }: MakingOfSectionProps) {
                     type="button"
                     onClick={() => setActiveLetter(item)}
                     title={`Power on ${item.letter} (${item.word})`}
-                    className={`relative w-11 h-14 sm:w-13 sm:h-16 rounded-xl border-2 font-mono-hud font-bold text-xl sm:text-2xl flex flex-col items-center justify-between py-1.5 transition-all duration-200 cursor-pointer select-none hover:-translate-y-1.5 ${slightTilt} ${spacer} ${getKitbashKeyStyle(
+                    className={`relative w-12 h-14 sm:w-13 sm:h-16 rounded-xl border-2 font-mono-hud font-bold text-xl sm:text-2xl flex flex-col items-center justify-between py-1.5 transition-all duration-200 cursor-pointer select-none hover:-translate-y-1.5 ${slightTilt} ${spacer} ${getKitbashKeyStyle(
                       item.letter,
                       isActive
                     )}`}
@@ -230,7 +230,7 @@ export function MakingOfSection({ onSelectChapter }: MakingOfSectionProps) {
                       ? 'perspective(1100px) rotateY(-2deg) translateY(-4px)'
                       : 'perspective(1100px) rotateY(-8deg)'
                   }}
-                  className="book-3d snap-start shrink-0 w-[250px] sm:w-[285px] h-[345px] sm:h-[380px] rounded-xl overflow-hidden text-left relative border-l-8 border-slate-950 shadow-2xl cursor-pointer group focus:outline-none"
+                  className="book-3d snap-start shrink-0 w-[228px] sm:w-[285px] h-[305px] sm:h-[380px] rounded-xl overflow-hidden text-left relative border-l-8 border-slate-950 shadow-2xl cursor-pointer group focus:outline-none"
                 >
                   <img
                     src={chapter.coverImage}

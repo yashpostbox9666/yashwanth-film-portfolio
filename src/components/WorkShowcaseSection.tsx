@@ -43,7 +43,7 @@ export function WorkShowcaseSection({
           <div
             role="tablist"
             aria-label="Portfolio work category"
-            className="metallic-pill p-1.5 rounded-full inline-flex items-center gap-1"
+            className="metallic-pill p-1 sm:p-1.5 rounded-full grid grid-cols-3 sm:inline-flex items-center gap-1 w-full sm:w-auto max-w-full"
           >
             <button
               id="tabFilmsActing"
@@ -51,15 +51,16 @@ export function WorkShowcaseSection({
               role="tab"
               aria-selected={activeTab === 'films'}
               onClick={() => onTabChange('films')}
-              className={`px-4 sm:px-5 py-2 rounded-full font-mono-hud text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center gap-2 ${
+              className={`px-2 sm:px-5 py-2 rounded-full font-mono-hud text-[10px] sm:text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap ${
                 activeTab === 'films'
-                  ? 'bg-slate-950 text-[#A3FF12] shadow-md scale-[1.02]'
+                  ? 'bg-slate-950 text-[#A3FF12] shadow-md sm:scale-[1.02]'
                   : 'text-slate-700 hover:text-slate-950'
               }`}
             >
-              <span>FILMS &amp; ACTING</span>
+              <span className="sm:hidden">FILMS</span>
+              <span className="hidden sm:inline">FILMS &amp; ACTING</span>
               <span
-                className={`px-1.5 py-0.5 rounded text-[10px] ${
+                className={`px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] ${
                   activeTab === 'films'
                     ? 'bg-[#A3FF12] text-slate-950'
                     : 'bg-slate-900/10 text-slate-700'
@@ -75,15 +76,16 @@ export function WorkShowcaseSection({
               role="tab"
               aria-selected={activeTab === 'experiments'}
               onClick={() => onTabChange('experiments')}
-              className={`px-4 sm:px-5 py-2 rounded-full font-mono-hud text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center gap-2 ${
+              className={`px-2 sm:px-5 py-2 rounded-full font-mono-hud text-[10px] sm:text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap ${
                 activeTab === 'experiments'
-                  ? 'bg-slate-950 text-[#A3FF12] shadow-md scale-[1.02]'
+                  ? 'bg-slate-950 text-[#A3FF12] shadow-md sm:scale-[1.02]'
                   : 'text-slate-700 hover:text-slate-950'
               }`}
             >
-              <span>SCREEN TESTS &amp; EDITING</span>
+              <span className="sm:hidden">TESTS</span>
+              <span className="hidden sm:inline">SCREEN TESTS &amp; EDITING</span>
               <span
-                className={`px-1.5 py-0.5 rounded text-[10px] ${
+                className={`px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] ${
                   activeTab === 'experiments'
                     ? 'bg-[#A3FF12] text-slate-950'
                     : 'bg-slate-900/10 text-slate-700'
@@ -99,16 +101,17 @@ export function WorkShowcaseSection({
               role="tab"
               aria-selected={activeTab === 'reactions'}
               onClick={() => onTabChange('reactions')}
-              className={`px-4 sm:px-5 py-2 rounded-full font-mono-hud text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center gap-2 ${
+              className={`px-2 sm:px-5 py-2 rounded-full font-mono-hud text-[10px] sm:text-xs font-bold tracking-wider transition-all duration-300 cursor-pointer flex items-center justify-center gap-1 sm:gap-2 whitespace-nowrap ${
                 activeTab === 'reactions'
-                  ? 'bg-slate-950 text-[#A3FF12] shadow-md scale-[1.02]'
+                  ? 'bg-slate-950 text-[#A3FF12] shadow-md sm:scale-[1.02]'
                   : 'text-slate-700 hover:text-slate-950'
               }`}
             >
-              <Users className="w-3.5 h-3.5" />
-              <span>AUDIENCE RESPONSE</span>
+              <Users className="w-3 h-3 sm:w-3.5 sm:h-3.5 hidden sm:inline" />
+              <span className="sm:hidden">CROWD</span>
+              <span className="hidden sm:inline">AUDIENCE RESPONSE</span>
               <span
-                className={`px-1.5 py-0.5 rounded text-[10px] ${
+                className={`px-1 sm:px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] ${
                   activeTab === 'reactions'
                     ? 'bg-[#A3FF12] text-slate-950'
                     : 'bg-slate-900/10 text-slate-700'
@@ -193,13 +196,13 @@ export function WorkShowcaseSection({
                   </div>
                 </button>
 
-                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+                <div className="p-3.5 sm:p-5 flex-1 flex flex-col justify-between gap-3">
                   <div>
                     <div className="flex items-baseline justify-between gap-2">
                       <button
                         type="button"
                         onClick={() => onSelectProject(project)}
-                        className="font-editorial text-2xl sm:text-3xl font-bold text-slate-950 hover:text-blue-900 text-left cursor-pointer transition-colors"
+                        className="font-editorial text-xl sm:text-3xl font-bold text-slate-950 hover:text-blue-900 text-left cursor-pointer transition-colors"
                       >
                         {project.title}
                       </button>
@@ -325,8 +328,8 @@ export function WorkShowcaseSection({
           </div>
 
           {/* Story Highlights Rings Row */}
-          <div className="flex flex-col sm:flex-row sm:items-center gap-3.5 shrink-0">
-            <div className="flex flex-wrap items-center gap-2.5 py-1">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3.5 shrink-0 max-w-full min-w-0">
+            <div className="flex flex-nowrap overflow-x-auto no-scrollbar sm:flex-wrap items-center gap-3 sm:gap-2.5 py-1">
               {INSTAGRAM_HIGHLIGHTS.map((hl) => (
                 <a
                   key={hl.label}
@@ -351,7 +354,7 @@ export function WorkShowcaseSection({
 
             <a
               href="#instagramFeedGrid"
-              className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-800 text-[#A3FF12] font-mono-hud text-xs font-bold shrink-0 shadow-lg transition-all hover:scale-[1.03]"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-950 hover:bg-slate-800 text-[#A3FF12] font-mono-hud text-xs font-bold shrink-0 shadow-lg transition-all hover:scale-[1.03]"
             >
               <Film className="w-3.5 h-3.5" />
               <span>VIEW 9 REELS BELOW ↓</span>

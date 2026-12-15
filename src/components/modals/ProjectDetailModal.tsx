@@ -34,11 +34,11 @@ export function ProjectDetailModal({
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
-      className="fixed inset-0 z-[80] bg-slate-950/65 backdrop-blur-xl flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+      className="fixed inset-0 z-[80] bg-slate-950/65 backdrop-blur-xl flex items-center justify-center p-2.5 sm:p-6 overflow-y-auto"
     >
-      <div className="glass-panel rounded-3xl w-full max-w-3xl max-h-[92vh] flex flex-col overflow-hidden bg-white/78">
+      <div className="glass-panel rounded-3xl w-full max-w-3xl max-h-[94dvh] sm:max-h-[92vh] flex flex-col overflow-hidden bg-white/78">
         {/* Header Bar */}
-        <div className="px-5 py-4 border-b border-white/70 bg-white/45 backdrop-blur-md flex items-center justify-between gap-3">
+        <div className="px-4 sm:px-5 py-3 sm:py-4 border-b border-white/70 bg-white/45 backdrop-blur-md flex items-center justify-between gap-3">
           <div className="min-w-0">
             <div className="font-mono-hud text-[10px] font-bold uppercase tracking-widest text-slate-700">
               {project ? `FILM DOSSIER // ${project.year}` : `BEHIND THE LENS // ${chapter?.index}`}
@@ -57,7 +57,7 @@ export function ProjectDetailModal({
           </button>
         </div>
 
-        <div className="p-5 overflow-y-auto space-y-5 text-sm">
+        <div className="p-4 sm:p-5 overflow-y-auto space-y-5 text-sm">
           {project ? (
             <>
               {project.accolade && (

@@ -20,7 +20,7 @@ export function InstagramGridSection() {
 
     if (isPlayingVideo && item.localVideoFallback) {
       return (
-        <div className="relative w-full h-[310px] bg-black">
+        <div className="relative w-full h-[265px] sm:h-[310px] bg-black">
           <video
             src={item.localVideoFallback}
             poster={item.localPosterFallback}
@@ -42,7 +42,7 @@ export function InstagramGridSection() {
     }
 
     return (
-      <div className="relative w-full h-[310px] bg-slate-950 overflow-hidden group/card">
+      <div className="relative w-full h-[265px] sm:h-[310px] bg-slate-950 overflow-hidden group/card">
         {item.localPosterFallback && (
           <img
             src={item.localPosterFallback}
@@ -106,17 +106,17 @@ export function InstagramGridSection() {
           </h3>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 w-full lg:w-auto">
           <div
             role="group"
             aria-label="Filter Instagram posts and reels"
-            className="metallic-pill p-1 rounded-full inline-flex items-center gap-1"
+            className="metallic-pill p-1 rounded-full grid grid-cols-3 sm:inline-flex items-center gap-1 w-full sm:w-auto"
           >
             <button
               id="btnIgFilterAll"
               type="button"
               onClick={() => setFilter('all')}
-              className={`px-3 py-1.5 rounded-full font-mono-hud text-[11px] font-bold cursor-pointer transition-all ${
+              className={`px-2 sm:px-3 py-1.5 rounded-full font-mono-hud text-[10px] sm:text-[11px] font-bold cursor-pointer transition-all whitespace-nowrap text-center ${
                 filter === 'all' ? 'bg-slate-950 text-[#A3FF12]' : 'text-slate-700 hover:text-slate-950'
               }`}
             >
@@ -126,22 +126,22 @@ export function InstagramGridSection() {
               id="btnIgFilterReels"
               type="button"
               onClick={() => setFilter('reel')}
-              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full font-mono-hud text-[11px] font-bold cursor-pointer transition-all ${
+              className={`inline-flex items-center justify-center gap-1 px-2 sm:px-3 py-1.5 rounded-full font-mono-hud text-[10px] sm:text-[11px] font-bold cursor-pointer transition-all whitespace-nowrap ${
                 filter === 'reel' ? 'bg-slate-950 text-[#A3FF12]' : 'text-slate-700 hover:text-slate-950'
               }`}
             >
-              <Film className="w-3 h-3" />
+              <Film className="w-3 h-3 shrink-0" />
               <span>REELS 0{reelCount}</span>
             </button>
             <button
               id="btnIgFilterPosts"
               type="button"
               onClick={() => setFilter('post')}
-              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full font-mono-hud text-[11px] font-bold cursor-pointer transition-all ${
+              className={`inline-flex items-center justify-center gap-1 px-2 sm:px-3 py-1.5 rounded-full font-mono-hud text-[10px] sm:text-[11px] font-bold cursor-pointer transition-all whitespace-nowrap ${
                 filter === 'post' ? 'bg-slate-950 text-[#A3FF12]' : 'text-slate-700 hover:text-slate-950'
               }`}
             >
-              <ImageIcon className="w-3 h-3" />
+              <ImageIcon className="w-3 h-3 shrink-0" />
               <span>STILLS 0{postCount}</span>
             </button>
           </div>
@@ -150,7 +150,7 @@ export function InstagramGridSection() {
             href={ARTIST_PROFILE.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-950 hover:bg-slate-800 text-[#A3FF12] font-mono-hud text-[11px] font-bold shadow"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full bg-slate-950 hover:bg-slate-800 text-[#A3FF12] font-mono-hud text-[11px] font-bold shadow"
           >
             <Instagram className="w-3.5 h-3.5" />
             <span>{ARTIST_PROFILE.instagramHandle} ↗</span>
@@ -159,12 +159,12 @@ export function InstagramGridSection() {
       </div>
 
       {/* 3-Column Responsive Retro CRT Monitor Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 items-stretch">
         {visibleItems.map((item, idx) => (
           <article
             key={item.id}
             data-shortcode={item.shortcode}
-            className="crt-bezel rounded-2xl p-3 flex flex-col gap-2.5 shadow-2xl transition-transform duration-300 hover:-translate-y-1.5"
+            className="crt-bezel rounded-2xl p-2.5 sm:p-3 flex flex-col gap-2.5 shadow-2xl transition-transform duration-300 hover:-translate-y-1.5"
           >
             {/* Top Monitor Bar */}
             <div className="flex items-center justify-between gap-2 px-1">

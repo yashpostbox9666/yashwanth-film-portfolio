@@ -35,10 +35,10 @@ export function WallOfWorkModal({ isOpen, onClose, onOpenProject }: WallOfWorkMo
     >
       {/* CRT Entrance Beam Power-On Container */}
       <div className="crt-power-on flex-1 flex flex-col">
-        <div className="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-5 pb-3 flex items-center justify-between gap-3">
-          <div>
-            <div className="font-mono-hud text-[11px] text-[#A3FF12] tracking-widest uppercase flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#A3FF12] animate-ping" />
+        <div className="relative z-10 max-w-6xl w-full mx-auto px-3.5 sm:px-6 pt-4 sm:pt-5 pb-3 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+          <div className="min-w-0">
+            <div className="font-mono-hud text-[10px] sm:text-[11px] text-[#A3FF12] tracking-widest uppercase flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full bg-[#A3FF12] animate-ping shrink-0" />
               <span>tuning the feeds...</span>
             </div>
             <h2
@@ -53,16 +53,17 @@ export function WallOfWorkModal({ isOpen, onClose, onOpenProject }: WallOfWorkMo
             id="btnCloseWallOfWork"
             type="button"
             onClick={onClose}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 font-mono-hud text-xs font-bold cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 font-mono-hud text-[11px] sm:text-xs font-bold cursor-pointer shrink-0"
           >
-            <span>EXIT SCREENING ROOM</span>
+            <span className="hidden sm:inline">EXIT SCREENING ROOM</span>
+            <span className="sm:hidden">EXIT</span>
             <X className="w-4 h-4" />
           </button>
         </div>
 
         {/* Curved Multi-CRT TV Monitor Wall */}
-        <div className="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 py-4 flex-1 space-y-5 flex flex-col justify-between">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="relative z-10 max-w-6xl w-full mx-auto px-3.5 sm:px-6 py-3 sm:py-4 flex-1 space-y-5 flex flex-col justify-between">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
             {FILM_PROJECTS.slice(0, 3).map((proj) => (
               <button
                 key={proj.id}

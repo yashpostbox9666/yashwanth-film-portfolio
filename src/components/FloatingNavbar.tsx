@@ -38,10 +38,10 @@ export function FloatingNavbar({
         <nav
           id="floatingPillNavbar"
           aria-label="Primary portfolio navigation"
-          className="metallic-pill rounded-full px-4 sm:px-5 py-2 flex flex-wrap md:flex-nowrap items-center justify-between gap-2 sm:gap-3 transition-all"
+          className="metallic-pill rounded-2xl md:rounded-full px-3 sm:px-5 py-2 flex flex-col sm:flex-row sm:flex-wrap md:flex-nowrap items-stretch sm:items-center justify-between gap-1.5 sm:gap-3 transition-all"
         >
           {/* Left Identity */}
-          <a href="#top" className="flex flex-col leading-tight min-w-0 group focus:outline-none">
+          <a href="#top" className="flex flex-col leading-tight min-w-0 group focus:outline-none pr-10 sm:pr-0">
             <span className="font-semibold text-xs sm:text-sm text-slate-900 group-hover:text-slate-950 truncate">
               {ARTIST_PROFILE.fullName}
             </span>
@@ -112,7 +112,7 @@ export function FloatingNavbar({
               </button>
             </div>
           ) : (
-            <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-4 text-[11px] sm:text-xs font-medium text-slate-700 ml-auto pr-10 sm:pr-12">
+            <div className="flex items-center justify-between sm:justify-end gap-2 sm:gap-4 text-[11px] sm:text-xs font-medium text-slate-700 sm:ml-auto pr-9 sm:pr-12 border-t border-white/60 pt-1.5 sm:border-t-0 sm:pt-0">
               <a
                 href={`mailto:${ARTIST_PROFILE.email}`}
                 onClick={(e) => {
@@ -121,13 +121,14 @@ export function FloatingNavbar({
                 }}
                 className="inline-flex items-center gap-1 hover:text-slate-950 transition-colors whitespace-nowrap"
                 title="Email & copy address"
+                aria-label={`Email ${ARTIST_PROFILE.email}`}
               >
                 {copiedEmail ? (
                   <Check className="w-3.5 h-3.5 text-emerald-600" />
                 ) : (
-                  <Mail className="w-3.5 h-3.5 text-slate-500 hidden sm:inline" />
+                  <Mail className="w-3.5 h-3.5 text-slate-600" />
                 )}
-                <span className="truncate max-w-[115px] sm:max-w-none">{ARTIST_PROFILE.email}</span>
+                <span className="hidden sm:inline">{ARTIST_PROFILE.email}</span>
               </a>
 
               <a
@@ -136,8 +137,8 @@ export function FloatingNavbar({
                 className="inline-flex items-center gap-1 text-rose-700 hover:text-rose-900 font-semibold transition-colors whitespace-nowrap"
                 title="Jump to live Instagram Reels & Stills grid"
               >
-                <Instagram className="w-3.5 h-3.5" />
-                <span>{ARTIST_PROFILE.instagramHandle}</span>
+                <Instagram className="w-3.5 h-3.5 shrink-0" />
+                <span className="truncate max-w-[125px] sm:max-w-none">{ARTIST_PROFILE.instagramHandle}</span>
               </a>
 
               <a
@@ -154,7 +155,7 @@ export function FloatingNavbar({
                 id="btnNavbarCredits"
                 type="button"
                 onClick={() => setCreditsExpanded(true)}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/80 hover:bg-white border border-white text-slate-900 font-semibold transition-all cursor-pointer shadow-xs whitespace-nowrap"
+                className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-full bg-white/80 hover:bg-white border border-white text-slate-900 font-semibold transition-all cursor-pointer shadow-xs whitespace-nowrap"
               >
                 <Sparkles className="w-3 h-3 text-emerald-600" />
                 <span>Credits ▾</span>
@@ -170,13 +171,13 @@ export function FloatingNavbar({
           onClick={onOpenWallOfWork}
           title="Pull me, or click to enter my Wall of Work (CRT Screening Room)"
           aria-label="Open My Wall of Work CRT screening room"
-          className="lanyard-sway group absolute right-4 sm:right-6 top-[calc(100%-6px)] flex flex-col items-center focus:outline-none cursor-pointer"
+          className="lanyard-sway group absolute right-2.5 sm:right-6 top-[calc(100%-6px)] flex flex-col items-center focus:outline-none cursor-pointer"
         >
-          <span className="block w-4 h-7 rounded-b-sm shadow-sm bg-gradient-to-r from-emerald-500 via-amber-400 to-rose-500 border-x border-slate-900/25" />
-          <span className="block w-5 h-1.5 rounded-full bg-gradient-to-r from-slate-200 via-white to-slate-300 border border-slate-500 -mt-0.5 shadow-sm" />
-          <span className="relative w-10 h-10 -mt-0.5 rounded-full bg-gradient-to-br from-[#A3FF12] via-emerald-400 to-emerald-800 border-2 border-slate-950 shadow-xl flex items-center justify-center">
+          <span className="block w-3 h-4 sm:w-4 sm:h-7 rounded-b-sm shadow-sm bg-gradient-to-r from-emerald-500 via-amber-400 to-rose-500 border-x border-slate-900/25" />
+          <span className="block w-4 sm:w-5 h-1.5 rounded-full bg-gradient-to-r from-slate-200 via-white to-slate-300 border border-slate-500 -mt-0.5 shadow-sm" />
+          <span className="relative w-8 h-8 sm:w-10 sm:h-10 -mt-0.5 rounded-full bg-gradient-to-br from-[#A3FF12] via-emerald-400 to-emerald-800 border-2 border-slate-950 shadow-xl flex items-center justify-center">
             <span className="absolute inset-0.5 rounded-full border border-white/40 pointer-events-none" />
-            <svg viewBox="0 0 24 24" className="w-5 h-5 fill-slate-950">
+            <svg viewBox="0 0 24 24" className="w-4 h-4 sm:w-5 sm:h-5 fill-slate-950">
               <path d="M12 2l2.7 5.8 6.3.8-4.6 4.4 1.2 6.3L12 16.2 6.4 19.3l1.2-6.3L3 8.6l6.3-.8L12 2z" />
             </svg>
           </span>

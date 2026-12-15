@@ -10,7 +10,7 @@ export function ProcessCabinet({ activeDrawerId, onSelectDrawer }: ProcessCabine
   const activeDrawer = PROCESS_DRAWERS.find((d) => d.id === activeDrawerId) ?? null;
 
   return (
-    <div id="processCabinet" className="relative w-full max-w-[260px]">
+    <div id="processCabinet" className="relative w-full max-w-[340px] lg:max-w-[260px]">
       {/* Manila specification card popping out above cabinet when a drawer is active */}
       {activeDrawer && (
         <div
