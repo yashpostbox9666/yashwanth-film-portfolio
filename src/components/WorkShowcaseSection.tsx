@@ -1,6 +1,7 @@
 import { ArrowUpRight, Award, Film, Instagram, Play, Scissors, Users } from 'lucide-react';
 import { ARTIST_PROFILE, CRAFT_SKILLS, FILM_PROJECTS, INSTAGRAM_HIGHLIGHTS } from '../data/portfolioData';
 import type { FilmProject, WorkTab } from '../types/portfolio';
+import { BrandWorksSection } from './BrandWorksSection';
 import { InstagramGridSection } from './InstagramGridSection';
 
 interface WorkShowcaseSectionProps {
@@ -237,18 +238,18 @@ export function WorkShowcaseSection({
             <div>
               <div className="font-mono-hud text-[10px] font-bold uppercase tracking-widest text-slate-950/80 flex items-center gap-1.5">
                 <Scissors className="w-3.5 h-3.5 text-slate-950" />
-                <span>EDITING &amp; FILMMAKING CRAFT · POST-PRODUCTION</span>
+                <span>FILMMAKING CRAFT &amp; DIGITAL MARKETING STACK</span>
               </div>
               <h3 className="font-editorial text-2xl sm:text-3xl font-bold text-slate-950 leading-tight">
-                Editing Skills &amp; Creative Stack
+                Editing, Direction &amp; Brand Content Skills
               </h3>
             </div>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-950 text-[#A3FF12] font-mono-hud text-[10px] font-bold self-start sm:self-auto">
-              <span>EDITOR OF ALL REELS &amp; THE PARALLEL ONE</span>
+              <span>EDITOR OF ALL REELS &amp; BRAND CAMPAIGNS</span>
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {CRAFT_SKILLS.map((skill) => (
               <div
                 key={skill.id}
@@ -272,6 +273,9 @@ export function WorkShowcaseSection({
             ))}
           </div>
         </div>
+
+        {/* Digital Marketing & Brand Campaigns Experience Showcase */}
+        <BrandWorksSection />
 
         {/* Instagram Social Feed & Story Highlights Bridge (@yashh_is_hhere / @yash_visions / @_skibidi_squad__) */}
         <div

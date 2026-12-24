@@ -1,4 +1,7 @@
 import type {
+  BeachBlastSlide,
+  BrandCampaignPost,
+  BrandExperienceItem,
   CraftSkillItem,
   FilmProject,
   InstagramGridItem,
@@ -32,6 +35,7 @@ export const ARTIST_PROFILE = {
     'currently: writing original screenplays',
     'currently: editing all reels & micro-shorts',
     'currently: directing indie short films',
+    'currently: creating ad reels & brand campaigns',
     'currently: honored by IIITDM Cinematics Club'
   ]
 } as const;
@@ -64,6 +68,320 @@ export const CRAFT_SKILLS: CraftSkillItem[] = [
     title: 'Screenwriting, Direction & Lead Acting',
     detail: 'Co-writing ensemble scripts, directing micro-shorts, and anchoring emotional and action beats as lead performer.',
     badge: 'WRITER · DIRECTOR · ACTOR'
+  },
+  {
+    id: 'skill-digital-marketing',
+    category: 'DIGITAL MARKETING · BRAND GROWTH',
+    title: 'Social Media Lead Generation & Ad Creatives',
+    detail: 'Designing high-converting visual campaigns across Instagram, Facebook & LinkedIn plus promotional brochures, posters, banners, Instagram Reels & YouTube Shorts.',
+    badge: 'LEADS GEN · REELS · AD CREATIVES'
+  },
+  {
+    id: 'skill-brand-design',
+    category: 'BRANDING & VENTURE DESIGN',
+    title: 'Brand Identity, Pitch Decks & UI Mockups',
+    detail: 'Building startup branding assets, investor pitch decks, visual infographics, sustainable product concepts, and early prototype UI mockups.',
+    badge: 'BRAND ASSETS · PITCH DECKS · UI'
+  }
+];
+
+export const BRAND_EXPERIENCES: BrandExperienceItem[] = [
+  {
+    id: 'exp-sri-hari-hara',
+    organization: 'Sri Hari Hara Properties Private Limited',
+    period: 'Nov 2024 – Present',
+    roleTitle: 'Social Media Leads Generation by Content Creation',
+    categoryBadge: 'REAL ESTATE · PERFORMANCE CONTENT',
+    deliverables: ['Instagram Reels', 'YouTube Shorts', 'Brochures', 'Posters & Banners', 'Instagram / FB / LinkedIn'],
+    highlights: [
+      'Designed visual content for social media (Instagram, Facebook, LinkedIn), boosting brand visibility and audience engagement.',
+      'Created marketing materials including brochures, posters, banners, and video ad creatives (Instagram Reels and YouTube Shorts) for company and brand promotions.',
+      'Partnered with the marketing team to develop digital campaign strategies that increased qualified leads.'
+    ],
+    reelsSlotNote: '7 live campaign creatives embedded below (@sriharihara_properties)'
+  },
+  {
+    id: 'exp-beach-blast',
+    organization: 'Beach Blast',
+    stageTag: 'Incubation Stage',
+    period: 'Aug 2024 – Present',
+    roleTitle: 'Founder | Digital Marketing Specialist',
+    categoryBadge: 'CLEAN-TECH VENTURE · BRANDING',
+    deliverables: ['Brand Identity', 'Investor Pitch Decks', 'Infographics', 'Product Visuals', 'Prototype UI Mockups'],
+    highlights: [
+      'Designed branding assets and visual concepts for an innovative air-based beach cleaning product.',
+      'Created pitch decks, infographics, and promotional materials to support digital marketing and investor outreach.',
+      'Contributed to sustainable product design visuals and UI mockups for early-stage hardware and digital prototypes.'
+    ],
+    reelsSlotNote: 'Interactive 10-slide ThinkStartup deck, 3D CAD prototype, surveys & concept video below'
+  }
+];
+
+export const SRI_HARI_HARA_POSTS: BrandCampaignPost[] = [
+  {
+    id: 'shh-1',
+    shortcode: 'DWVqzygEj50',
+    projectSeries: 'Indraprastha Phase II',
+    formatLabel: 'CAMPAIGN POSTER',
+    mediaType: 'post',
+    title: 'Indraprastha – The Divine Village (Phase II)',
+    location: 'Hajipally, Shadnagar Town',
+    dateLabel: 'Mar 26, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      'Premium villa plots in a gated community at Hajipally, Shadnagar featuring CC roads, underground drainage, children’s park & rainwater harvesting.',
+    keySpecs: ['Starting ₹24 Lakhs', '147 – 300 Sq. Yds', 'Gated Community'],
+    permalink: 'https://www.instagram.com/p/DWVqzygEj50/',
+    embedUrl: 'https://www.instagram.com/p/DWVqzygEj50/embed/'
+  },
+  {
+    id: 'shh-2',
+    shortcode: 'DWVos2Pko0z',
+    projectSeries: 'Maitreya @ Fourth City',
+    formatLabel: 'GROWTH AD',
+    mediaType: 'post',
+    title: 'Maitreya @ Fourth City – Premium Villa Plots',
+    location: 'Srisailam Highway · Fourth City Belt',
+    dateLabel: 'Mar 25, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      'DTCP & TS RERA approved layout 25 mins from Airport along Srisailam Highway with 40 & 30 ft CC roads and 100% Vastu planning.',
+    keySpecs: ['Starting ₹22 Lakhs', '167 – 600 Sq. Yds', 'DTCP & TS RERA'],
+    permalink: 'https://www.instagram.com/p/DWVos2Pko0z/',
+    embedUrl: 'https://www.instagram.com/p/DWVos2Pko0z/embed/'
+  },
+  {
+    id: 'shh-3',
+    shortcode: 'DWRZBxZkucy',
+    projectSeries: 'Indraprastha Phase II',
+    formatLabel: 'AI VISUAL AD',
+    mediaType: 'post',
+    title: 'Indraprastha Phase II – HMDA Infrastructure Highlight',
+    location: 'Hajipally Village, Shadnagar Town',
+    dateLabel: 'Mar 24, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      'AI-assisted campaign visual showcasing HMDA & RERA approved gated villa plots with ready 40 & 33 ft CC roads and avenue plantation.',
+    keySpecs: ['Starting ₹24 Lakhs', 'HMDA & RERA', 'Ready Infrastructure'],
+    permalink: 'https://www.instagram.com/p/DWRZBxZkucy/',
+    embedUrl: 'https://www.instagram.com/p/DWRZBxZkucy/embed/'
+  },
+  {
+    id: 'shh-4',
+    shortcode: 'DWOsxKMEkJU',
+    projectSeries: 'Gachibowli Commercial',
+    formatLabel: 'COMMERCIAL AD',
+    mediaType: 'post',
+    title: '1,500 Sq. Yds Commercial Plot – Near WIPRO Campus',
+    location: 'Gachibowli, Hyderabad IT Corridor',
+    dateLabel: 'Mar 23, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      '100 ft road-facing, East-facing landmark commercial parcel adjacent to WIPRO campus designed for corporate HQ or retail hub inquiries.',
+    keySpecs: ['1,500 Sq. Yds', '₹2L / Sq. Yd', '100 ft Road-Facing'],
+    permalink: 'https://www.instagram.com/p/DWOsxKMEkJU/',
+    embedUrl: 'https://www.instagram.com/p/DWOsxKMEkJU/embed/'
+  },
+  {
+    id: 'shh-5',
+    shortcode: 'DWNx0W_EiTI',
+    projectSeries: 'Maitreya @ Fourth City',
+    formatLabel: 'INVESTMENT AD',
+    mediaType: 'post',
+    title: 'Maitreya @ Fourth City – Corridor Connectivity Ad',
+    location: 'Srisailam Highway Growth Belt',
+    dateLabel: 'Mar 22, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      'Lead-generation creative spotlighting ORR & Airport connectivity, underground utilities, and water connection to every plot.',
+    keySpecs: ['Starting ₹22 Lakhs', '167 – 600 Sq. Yds', 'ORR & Airport Access'],
+    permalink: 'https://www.instagram.com/p/DWNx0W_EiTI/',
+    embedUrl: 'https://www.instagram.com/p/DWNx0W_EiTI/embed/'
+  },
+  {
+    id: 'shh-6',
+    shortcode: 'DWNr8lEkgQY',
+    projectSeries: 'Indraprastha Phase II',
+    formatLabel: 'AI CONCEPT POSTER',
+    mediaType: 'post',
+    title: 'Shadnagar Growth Corridor – Immediate Registration',
+    location: 'Shadnagar Town, Telangana',
+    dateLabel: 'Mar 22, 2026',
+    collaborators: '@sriharihara_properties × @ms.deva69',
+    captionExcerpt:
+      'Conversion-focused AI ad visual targeting weekend-home and future-villa buyers with 100% Vastu and immediate registration messaging.',
+    keySpecs: ['Starting ₹25 Lakhs', '147 – 300 Sq. Yds', 'Immediate Registration'],
+    permalink: 'https://www.instagram.com/p/DWNr8lEkgQY/',
+    embedUrl: 'https://www.instagram.com/p/DWNr8lEkgQY/embed/'
+  },
+  {
+    id: 'shh-7',
+    shortcode: 'DD2BrPIS0jz',
+    projectSeries: 'Maitreya @ Fourth City',
+    formatLabel: '4-SLIDE CAROUSEL',
+    mediaType: 'carousel',
+    title: 'SpaceVision’s Maitreya – Launch Brochure Carousel',
+    location: 'Srisailam Highway · Hyderabad',
+    dateLabel: 'Dec 21, 2024',
+    collaborators: '@sriharihara_properties',
+    captionExcerpt:
+      'Four-slide digital brochure highlighting Fourth City proximity, Srisailam Highway & Regional Ring Road links, 25 mins from Shamshabad Airport.',
+    keySpecs: ['4-Slide Carousel', 'DTCP Approved', '25m to RGIA Airport'],
+    permalink: 'https://www.instagram.com/p/DD2BrPIS0jz/',
+    embedUrl: 'https://www.instagram.com/p/DD2BrPIS0jz/embed/'
+  }
+];
+
+export const BEACH_BLAST_DECK_SLIDES: BeachBlastSlide[] = [
+  {
+    slideNumber: 1,
+    kicker: 'SLIDE 01 · BRAND IDENTITY',
+    title: 'Beach Blast — Effortless Sand Removal, Ultimate Freshness!',
+    summaryBullets: [
+      'Air-based walk-in sand removal booth designed for high-footfall beaches, resorts & tourism zones.',
+      'Visual identity system combining sun, ocean wave motif, navy typography, and product mascot/booth mockup.'
+    ],
+    metricBadge: 'THINKSTARTUP DECK',
+    visualAsset: {
+      src: './media/beachblast/beachblast-concept-booth.png',
+      caption: 'Beach Blast Branded Product Booth Concept & Logomark',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 2,
+    kicker: 'SLIDE 02 · PROBLEM STATEMENT',
+    title: 'Sand: A Sticky Problem at Every Beach (n = 53 Surveyed)',
+    summaryBullets: [
+      '64.2% of beachgoers struggle with wet sand clinging to skin and 45.3% cite discomfort while changing clothes.',
+      '34% track loose sand into cars & homes; traditional towel wiping is messy and nearby public showers are scarce.'
+    ],
+    metricBadge: '53 SURVEY RESPONSES',
+    visualAsset: {
+      src: './media/beachblast/beachblast-survey-painpoints.png',
+      caption: 'Primary User Research — Beach Visit Pain Points (n = 53)',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 3,
+    kicker: 'SLIDE 03 · OUR SOLUTION',
+    title: 'Enclosed Air-Blast Pod Concept & Walkthrough Video',
+    summaryBullets: [
+      'Step-in ventilated booth with multi-angle directional air nozzles that remove dry and damp sand in seconds.',
+      'Zero wasted freshwater compared to beach showers while keeping sand safely contained on the shoreline.'
+    ],
+    metricBadge: 'CONCEPT DEMO VIDEO',
+    visualAsset: {
+      src: './media/beachblast/beachblast-pitch-video.mp4',
+      caption: 'Beach Blast ThinkStartup Embedded Concept Demo Video',
+      kind: 'video'
+    }
+  },
+  {
+    slideNumber: 4,
+    kicker: 'SLIDE 04 · PRODUCT FEATURES',
+    title: 'User-Validated Feature Priorities',
+    summaryBullets: [
+      'Top respondent priorities: Effective sand removal (69.8%), Easy beach/parking access (54.7%), Eco-friendly operation (49.1%).',
+      'Engineered for quick <1 minute sessions (39.6%) with optional fresh scent/cooling and private changing comfort.'
+    ],
+    metricBadge: '69.8% TOP PRIORITY',
+    visualAsset: {
+      src: './media/beachblast/beachblast-survey-features.png',
+      caption: 'Primary User Research — Desired Pod Features (n = 53)',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 5,
+    kicker: 'SLIDE 05 · COMPETITOR EDGE',
+    title: '3D Prototype Concept vs Existing Alternatives',
+    summaryBullets: [
+      'Early 3D wheeled CAD cabin mockup built for rapid shoreline deployment and enclosed user privacy.',
+      'First-mover advantage: no enclosed, hygienic air-based beach cleaning pod exists vs poorly maintained showers & towels.'
+    ],
+    metricBadge: '3D CAD PROTOTYPE',
+    visualAsset: {
+      src: './media/beachblast/beachblast-cad-prototype.jpg',
+      caption: 'Early 3D CAD Wheeled Cabin Prototype Mockup',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 6,
+    kicker: 'SLIDE 06 · USP & IMPACT',
+    title: 'Sustainability, Comfort & High Social Impact',
+    summaryBullets: [
+      'Eliminates heavy coastal water waste by replacing fresh-water rinses with high-efficiency closed-cabin airflow.',
+      'Built for accessible coastal deployment with clean aesthetic branding and zero single-use wipes.'
+    ],
+    metricBadge: 'ECO-FIRST DESIGN',
+    visualAsset: {
+      src: './media/beachblast/beachblast-concept-booth.png',
+      caption: 'Sustainable Shoreline Pod Visual Identity',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 7,
+    kicker: 'SLIDE 07 · FEASIBILITY & UNIT ECONOMICS',
+    title: 'Solar-Hybrid Airflow Architecture & 2–3 Month Break-Even',
+    summaryBullets: [
+      'Technical stack: PV solar array -> DC-AC -> Battery storage -> PID-controlled high-velocity fan inside Sand Dryer Cabin.',
+      'Business model: ₹30–₹50 pay-per-use pricing targeting 2–3 month break-even plus franchises, leases & digital sponsorships.'
+    ],
+    metricBadge: '₹30–₹50 · 2–3 MO ROI',
+    visualAsset: {
+      src: './media/beachblast/beachblast-system-diagram.png',
+      caption: 'PV Solar + Battery + PID Airflow System Architecture Diagram',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 8,
+    kicker: 'SLIDE 08 · TRACTION ROADMAP',
+    title: '6-Stage Venture Execution Pipeline',
+    summaryBullets: [
+      'Stage 1: Market Feasibility & 53-User Validation -> Stage 2: Product Development -> Stage 3: Partnership Initiation.',
+      'Stage 4: Beachfront Pilot Programs -> Stage 5: User Feedback Integration -> Stage 6: Fundraising & Commercial Entry.'
+    ],
+    metricBadge: '6 EXECUTION STAGES',
+    visualAsset: {
+      src: './media/beachblast/beachblast-cad-prototype.jpg',
+      caption: 'Incubation Development & Pilot Prototyping Visual',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 9,
+    kicker: 'SLIDE 09 · FUTURE SCOPE',
+    title: 'Connected Coastal Ecosystem & Safety Extensions',
+    summaryBullets: [
+      'Global franchise/resort scaling, in-cabin digital sponsor screens, mobile booking & rewards app, and kids/pets/athletes pods.',
+      'Trackable Visitor Entry Tags and AI-assisted drowning detection & smart coastal emergency alerts.'
+    ],
+    metricBadge: 'RESORTS + AI SAFETY',
+    visualAsset: {
+      src: './media/beachblast/beachblast-system-diagram.png',
+      caption: 'Modular Smart Pod Expansion Blueprint',
+      kind: 'image'
+    }
+  },
+  {
+    slideNumber: 10,
+    kicker: 'SLIDE 10 · FOUNDING TEAM',
+    title: 'ThinkStartup Venture Leadership',
+    summaryBullets: [
+      'Sai Rishitha Chalamalasetti — Founder | Yashwanth Mukkara — Co-Founder & Digital Marketing Specialist.',
+      'Full creative direction of brand identity, primary market research infographics, pitch deck design & prototype UI visuals.'
+    ],
+    metricBadge: 'CO-FOUNDER',
+    visualAsset: {
+      src: './media/beachblast/beachblast-concept-booth.png',
+      caption: 'Beach Blast ThinkStartup Presentation',
+      kind: 'image'
+    }
   }
 ];
 

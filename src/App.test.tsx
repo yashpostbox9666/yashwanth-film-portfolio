@@ -52,6 +52,27 @@ describe('Yashwanth Filmmaking & Acting Portfolio', () => {
     });
     expect(container.textContent).toContain('MAD x 808 — Audience Response I');
     expect(container.querySelector('#editingSkillsSection')?.textContent).toContain('Narrative & Micro-Short Editing');
+    expect(container.querySelector('#editingSkillsSection')?.textContent).toContain('Social Media Lead Generation & Ad Creatives');
+    expect(container.querySelector('#brandWorksSection')?.textContent).toContain('Sri Hari Hara Properties Private Limited');
+    expect(container.querySelector('#brandWorksSection')?.textContent).toContain('Beach Blast');
+    expect(container.querySelector('#brandWorksSection')?.textContent).toContain('Founder | Digital Marketing Specialist');
+
+    // Verify all 7 Sri Hari Hara Properties Instagram campaign creatives & filter
+    const shhGallery = container.querySelector('#sriHariHaraGallery');
+    expect(shhGallery?.querySelectorAll('article[data-shh-shortcode]')).toHaveLength(7);
+    expect(shhGallery?.textContent).toContain('Indraprastha – The Divine Village (Phase II)');
+    expect(shhGallery?.textContent).toContain('1,500 Sq. Yds Commercial Plot – Near WIPRO Campus');
+    expect(shhGallery?.textContent).toContain('SpaceVision’s Maitreya – Launch Brochure Carousel');
+
+    // Verify Beach Blast 10-slide ThinkStartup pitch deck navigation
+    const bbShowcase = container.querySelector('#beachBlastDeckShowcase');
+    expect(bbShowcase?.textContent).toContain('SLIDE 01 / 10');
+    const nextSlideBtn = container.querySelector('#btnBeachBlastNextSlide') as HTMLButtonElement;
+    await act(async () => {
+      nextSlideBtn.click();
+    });
+    expect(bbShowcase?.textContent).toContain('SLIDE 02 / 10');
+    expect(bbShowcase?.textContent).toContain('n = 53 Surveyed');
   });
 
   it('opens process drawer spec cards, film dossier modal, kitbash letters, and Wall of Work screening room', async () => {

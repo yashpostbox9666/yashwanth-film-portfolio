@@ -44,6 +44,47 @@ export interface InstagramGridItem {
   localPosterFallback?: string;
 }
 
+export interface BrandExperienceItem {
+  id: string;
+  organization: string;
+  stageTag?: string;
+  period: string;
+  roleTitle: string;
+  categoryBadge: string;
+  deliverables: string[];
+  highlights: string[];
+  reelsSlotNote: string;
+}
+
+export interface BrandCampaignPost {
+  id: string;
+  shortcode: string;
+  projectSeries: 'Indraprastha Phase II' | 'Maitreya @ Fourth City' | 'Gachibowli Commercial';
+  formatLabel: string;
+  mediaType: 'post' | 'carousel';
+  title: string;
+  location: string;
+  dateLabel: string;
+  collaborators: string;
+  captionExcerpt: string;
+  keySpecs: string[];
+  permalink: string;
+  embedUrl: string;
+}
+
+export interface BeachBlastSlide {
+  slideNumber: number;
+  kicker: string;
+  title: string;
+  summaryBullets: string[];
+  metricBadge?: string;
+  visualAsset?: {
+    src: string;
+    caption: string;
+    kind: 'image' | 'video';
+  };
+}
+
 export interface ProcessDrawerItem {
   id: string;
   stepNumber: string;
